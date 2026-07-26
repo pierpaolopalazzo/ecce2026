@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pierpaolo Palazzo — ECCE Europe 2026</title>
+<meta name="description" content="A Hilbert-based frequency-disturbance diagnostic (P_Δf) for Ferranti-effect monitoring in low-inertia grids — ECCE Europe 2026.">
+<style>
+  :root{
+    --navy:#16273F; --steel:#3C5A78; --accent:#B23A48;
+    --paper:#F8F6F1; --ink:#1E1E1E; --mute:#6B7280; --card:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --paper:#0E1826; --ink:#EAECEF; --mute:#9AA4B2; --card:#182739; --navy:#EAECEF; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5; -webkit-font-smoothing:antialiased;
+  }
+  .band{height:6px;background:var(--navy)}
+  .band + .rule{height:2px;background:var(--accent)}
+  .wrap{max-width:640px;margin:0 auto;padding:2.4rem 1.3rem 3rem}
+  h1{font-family:Georgia,"Times New Roman",serif;color:var(--navy);
+     font-size:1.7rem;line-height:1.25;margin:.2rem 0 .1rem}
+  .sub{color:var(--steel);font-size:1.02rem;margin:.1rem 0 .3rem}
+  .who{color:var(--mute);font-size:.92rem;margin:.6rem 0 1.4rem}
+  .who b{color:var(--ink)}
+  .accent{color:var(--accent)}
+  ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+  a.card{
+    display:flex;align-items:center;gap:.9rem;text-decoration:none;
+    background:var(--card);color:inherit;border:1px solid rgba(128,128,128,.22);
+    border-left:4px solid var(--accent);border-radius:8px;padding:.85rem 1rem;
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  a.card:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(0,0,0,.10)}
+  a.card .t{font-weight:600}
+  a.card .d{color:var(--mute);font-size:.85rem}
+  a.card .ico{font-size:1.3rem;width:1.6rem;text-align:center}
+  a.card .col{display:flex;flex-direction:column}
+  .todo{border-left-color:var(--mute);opacity:.72}
+  .foot{color:var(--mute);font-size:.8rem;margin-top:1.8rem;
+        border-top:1px solid rgba(128,128,128,.2);padding-top:1rem}
+  code{font-family:Consolas,ui-monospace,monospace;font-size:.82em}
+</style>
+</head>
+<body>
+  <div class="band"></div><div class="rule"></div>
+  <div class="wrap">
+    <h1>A Hilbert-Based Frequency-Disturbance Diagnostic for the Ferranti Effect</h1>
+    <div class="sub">Monitoring low-inertia grids with the disturbance-power indicator <span class="accent">P<sub>&Delta;f</sub></span>.</div>
+    <div class="who"><b>Pierpaolo Palazzo</b> — University of Foggia · presented at <b>ECCE Europe 2026</b>, Valencia.</div>
+
+    <ul>
+      <!-- Replace href="#" placeholders with the real URLs. -->
+      <li><a class="card todo" href="#" data-fill="paper-pdf">
+        <span class="ico">📄</span>
+        <span class="col"><span class="t">Paper (PDF)</span><span class="d">Full conference contribution — <em>add link</em></span></span>
+      </a></li>
+
+      <li><a class="card" href="https://doi.org/10.5281/zenodo.20467089">
+        <span class="ico">🗄️</span>
+        <span class="col"><span class="t">Code &amp; data — Zenodo</span><span class="d">doi:10.5281/zenodo.20467089</span></span>
+      </a></li>
+
+      <li><a class="card todo" href="#" data-fill="techrxiv">
+        <span class="ico">📝</span>
+        <span class="col"><span class="t">Preprint — TechRxiv</span><span class="d">Open preprint — <em>add link</em></span></span>
+      </a></li>
+
+      <li><a class="card" href="mailto:pierpaolo.palazzo@unifg.it?subject=ECCE%202026%20%E2%80%94%20Ferranti%20P%CE%94f">
+        <span class="ico">✉️</span>
+        <span class="col"><span class="t">Email</span><span class="d">pierpaolo.palazzo@unifg.it</span></span>
+      </a></li>
+    </ul>
+
+    <div class="foot">
+      Looking for collaboration on PMU records, real-line validation, or HIL testbeds —
+      grid operators, inverter makers, wind/PV/BESS partners welcome.
+    </div>
+  </div>
+</body>
+</html>
